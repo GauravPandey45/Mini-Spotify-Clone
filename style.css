@@ -1,0 +1,136 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+nav {
+    height: 11%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+#logo {
+    width: 20%;
+}
+
+#logo img {
+    width: 40%;
+    margin: 0px 35px;
+
+}
+ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    font-weight: bold;
+}
+
+li {
+    margin: 0px 20px;
+}
+
+.songList img {
+    width: 10%;
+    padding: 0px 38px;
+}
+
+.content{
+    height: 72%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(61, 59, 59);
+}
+
+.frame {
+    height: 98%;
+    width: 70%;
+    border-radius: 18px;
+    background-image: image-set("rockband.webp");
+    background-size: cover;
+}
+
+h3 {
+    margin: 14px;
+    color: white;
+}
+
+.songList {
+    height: 10%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+
+.songItem {
+    margin: 0px 80px;
+}
+
+.playButton {
+    font-size: larger;
+}
+
+.playback-control{
+    height: 17%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.player{
+    height: 85%;
+    width: 80%;
+    border: solid;
+    border-radius: 18px;
+    background-color: rgb(61, 59, 59);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.songdisplay {
+    width: 15%;
+    height: 29%;
+    margin-top: 12px;
+    margin-right: 598px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+}
+
+#equalizer video{
+    width: 12vb;
+    height: 7vh;
+}
+
+#progressbar{
+    width: 70%;
+}
+
+.icons{
+    font-size: xx-large;
+}

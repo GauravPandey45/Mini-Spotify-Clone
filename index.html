@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - One stop for all music</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <div id="logo">
+                        <img src="spotifylogo.webp">
+                 </div>   
+            <ul>    
+                <li>Home</li>
+                <li>About</li>
+            </ul>
+        </nav>
+        <div class="content">
+            <div class="frame">
+                <h3>Best of NCS - No Copyright Sounds.</h3>
+                <div class="songList">
+                        <img src="invisible.jpg" > 
+                        <span id="1" class="songItem">Invisible</span>
+                        <div class="playButton">
+                            <span class="ri-play-circle-fill"></span>
+                        </div>
+                </div>
+                <div class="songList">
+                        <img src="Savannah.jpg" > 
+                        <span id="2" class="songItem">Savannah</span>
+                        <div class="playButton">
+                            <span class="ri-play-circle-fill"></span>
+                        </div>
+                </div>
+                <div class="songList">
+                        <img src="cold.jpg" > 
+                        <span id="3" class="songItem">Cold</span>
+                        <div class="playButton">
+                            <span class="ri-play-circle-fill"></span>
+                        </div>
+                </div>
+                <div class="songList">
+                        <img src="Invincible.webp" > 
+                        <span id="4" class="songItem">Invincible</span>
+                        <div class="playButton">
+                            <span class="ri-play-circle-fill"></span>
+                        </div>
+                </div>
+                <div class="songList">
+                        <img src="fearless.jpg" > 
+                        <span id="5" class="songItem">Fearless</span>
+                        <div class="playButton">
+                            <span class="ri-play-circle-fill"></span>
+                        </div>
+                </div>
+            </div>
+        </div>
+        <div class="playback-control">
+            <div class="player">
+                <div class="songdisplay">
+                    <span id="songname"></span>
+                    <span id="equalizer"></span>
+                </div>
+                <input type="range" id="progressbar" min="0" max="100">
+                <div class="icons">
+                    <i class="ri-skip-back-fill" id="masterPrevious"></i>
+                    <i class="ri-play-circle-fill" id="masterPlay"></i>
+                    <i class="ri-skip-forward-fill" id="masterForward"></i>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
